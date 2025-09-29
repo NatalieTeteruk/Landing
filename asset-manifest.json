@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Landing/static/css/main.99d06671.css",
+    "main.js": "/Landing/static/js/main.cfac7971.js",
+    "static/media/business.png": "/Landing/static/media/business.da68cf475ff7e505f178.png",
+    "static/media/image 237.png": "/Landing/static/media/image 237.dec67c9668361b29adf2.png",
+    "static/media/Group 454.png": "/Landing/static/media/Group 454.d3b44b800ce7d50d67f2.png",
+    "static/media/project.png": "/Landing/static/media/project.bdbdba54e4486cc3f54b.png",
+    "static/media/man1.jpg": "/Landing/static/media/man1.f6f9b799954b49735acf.jpg",
+    "static/media/Map-Latin_America.svg.png": "/Landing/static/media/Map-Latin_America.svg.0b601e64494173fc7350.png",
+    "static/media/Imagen1.png": "/Landing/static/media/Imagen1.0138200fa9c7b758c455.png",
+    "static/media/Imagen2.png": "/Landing/static/media/Imagen2.4470279943fdfce48bac.png",
+    "static/media/Imagen.png": "/Landing/static/media/Imagen.b60143efbea69a5d0418.png",
+    "static/media/logo eccom award 2020.png": "/Landing/static/media/logo eccom award 2020.71f9a34c58bee4833a53.png",
+    "static/media/logo eccom award 2021.png": "/Landing/static/media/logo eccom award 2021.38f690daef3e3e9b374d.png",
+    "index.html": "/Landing/index.html",
+    "main.99d06671.css.map": "/Landing/static/css/main.99d06671.css.map",
+    "main.cfac7971.js.map": "/Landing/static/js/main.cfac7971.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.99d06671.css",
+    "static/js/main.cfac7971.js"
+  ]
+}

@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.info {
+    width: 100%;
+    min-height: 802px;
+    padding: 80px 20px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.infoTitle {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    text-align: center;
+    color: #000033;
+    margin-bottom: 50px;
+    max-width: 90%;
+}
+
+.cardsRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    height: 200px; 
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(199, 211, 248, 0.7);
+    border-color: #007bff;
+}
+
+.card:hover::after {
+    height: 2px;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.cardIcon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.cardIconImage {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.cardTitle {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    color: #333;
+    margin: 0;
+    flex: 1;
+}
+
+.cardMainWrap {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between; 
+}
+
+.descriptionWrap {
+    margin-bottom: 5px;
+}
+
+.cardDescription {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    color: #4D4D70;
+    margin: 0;
+}
+
+.card a {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    align-items: center;
+    margin-top: auto; 
+}
+
+.card a:hover {
+    color: #07478b;
+
+}
+
+.card a::after {
+    content: '→';
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card a:hover::after {
+    transform: translateX(3px);
+}
+
+.rectangleDown {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    overflow: hidden;
+}
+
+.rectangleDown img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

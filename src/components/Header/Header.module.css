@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.header {
+  width: 100%;
+  height: 93px;
+  background-image: url(../../assets/images/Rectangle\ 415.png);
+  position: sticky;
+  top: 0;
+  padding: 22px 0 32px 0;
+  z-index: 1000;
+}
+
+.headerContainer {
+  max-width: 1364px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+ 
+}
+
+.logoImage {
+  width: 124px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.navigation {
+  flex: 1;
+}
+
+.menuList {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+.menu-item {
+  margin: 0;
+}
+
+.menuLink {
+  text-decoration: none;
+  color: #fdfdfd;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.registerButton {
+  width: 182px;
+  height: 56px;
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.register-button:hover {
+  background-color: #0056b3;
+}
+
+.menuList {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 60px;;
+}
+
+.menuItems {
+  position: relative;
+}
+
+.selectWrapper {
+  min-width: 100px;
+}
+
+.customSelect {
+  font-size: inherit;
+  font-family: inherit;
+}
+
+.customSelect :global(.select__control) {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.customSelect :global(.select__control:hover) {
+  border: none !important;
+}
+
+.customSelect :global(.select__placeholder) {
+  color: white;
+  opacity: 1;
+}
+
+.customSelect :global(.select__single-value) {
+  color: white !important;
+}

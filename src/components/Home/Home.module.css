@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.home{
+    width: 100%;
+    height: 775px ;
+    background-image: url(../../assets/images/Rectangle\ 415.png); 
+    object-fit: cover;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.wrap{
+    width: 1139px;
+    height: 840px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 144px;
+}
+
+.homeContent{
+    width: 660px;
+    height: 545px;
+    margin-top: 128px;
+    margin-right: 60px;
+    position: relative;
+}
+
+.pageInfo{
+    width: 607px;
+    height: 252px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 52px;
+    line-height: 55px;
+    letter-spacing: 0%;
+    color: white;
+}
+
+
+.whiteBtn{
+    width: 188px;
+    height: 56px;
+    border-radius: 4px;
+    padding: 16px;
+    background: #ffffff;
+    color: black;
+    border: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 18px;
+    line-height: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.whiteBtn:hover {
+    background: #c9d5f5;
+    transform: translateY(-2px);
+}
+
+.btnFrame{
+    width: 198px;
+    height: 56px;
+    border-radius: 4px;
+    padding: 16px;
+    background: none;
+    color: rgb(255, 255, 255);
+    border: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    cursor: pointer;
+    margin-left: 55px;
+}
+
+.lineBtnRight{
+   margin-bottom: -2px;
+   margin-left: 4px;
+
+}
+.infoFrame{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 73px;
+    position: relative;
+    z-index: 30;
+}
+
+.txtStyle{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+    color: white;
+}
+
+.txtStyles{
+font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    color: white;
+}
+.imgHome{
+    width: 753px;
+    height: 840px;
+    position: relative;
+    z-index: 30;
+}
+
+.businessImg{
+    position: absolute;
+    width: 690px;
+    height: 775px;
+    margin-left: 45px;
+    z-index: 40;
+}
+
+.rectangleImage{
+    width: 798px;
+    height: 465px;
+    position: absolute;
+    margin-top: 310px;
+    z-index: 10;
+    margin-left: 680px;
+   
+}

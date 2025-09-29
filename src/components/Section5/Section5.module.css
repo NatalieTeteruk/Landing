@@ -1,0 +1,137 @@
+.aboutWrap {
+  padding: 80px 0;
+  background-color: #100fa8;
+}
+
+.sliderContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+.sliderImg {
+  width: 569px;
+  height: 436px;
+  border-radius: 16px;
+}
+
+.slider {
+  position: relative;
+  overflow: hidden;
+  height: 500px;
+}
+
+.slidesContainer {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  height: 100%;
+}
+
+.slide {
+  display: flex;
+  flex: 0 0 100%;
+  height: 100%;
+  min-width: 100%;
+}
+
+.imageContainer {
+  flex: 0 0 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.textContainer {
+  flex: 0 0 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slideTitle {
+  color: #ffffff;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-family: "Montserrat", sans-serif;
+  font-style: bold;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.slideSubtitle {
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 48px;
+}
+.mainSliderTitle{
+    width: 542px;
+    height: 136px;
+    margin-bottom: 48px;
+}
+
+.slideDescription {
+  width: 540px;
+  height: 108px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #ffffff;
+}
+
+.slideBtn{
+    width: 188px;
+    height: 56px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 24px;
+    color:#100FA8 ;
+}
+
+.sliderBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.233);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s;
+  z-index: 10;
+}
+
+.sliderBtn:hover {
+  background: rgba(255, 255, 255, 0.623);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev {
+  left: 20px;
+}
+
+.next {
+  right: 20px;
+}
